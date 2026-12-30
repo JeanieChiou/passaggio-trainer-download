@@ -1,0 +1,43 @@
+{
+ "build": 300,
+ "version": "2026-12-30",
+ "notes": "新的「旋律」頁：用你唱過的錄音畫出每個字的音，再一句一句對著原唱改。「設定」可以選字體：粉圓體或芫荽體，注音也會跟著換。",
+ "minRollback": 0,
+ "files": [
+  {
+   "name": "passaggio-trainer.exe",
+   "size": 20320768,
+   "sha256": "fbe4ffb1a26bbcf7f355158ce99f566af7e40112fd9eddc403f60811de14a8c2"
+  },
+  {
+   "name": "WebView2Loader.dll",
+   "size": 160880,
+   "sha256": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
+  },
+  {
+   "name": "LXGWWenKaiTC-OFL.txt",
+   "size": 4395,
+   "sha256": "1a13783bf4337242834b60309cdcdbeb566ae3f923576fdbba8b78db9d174def"
+  },
+  {
+   "name": "Huninn-OFL.txt",
+   "size": 4382,
+   "sha256": "d71824aeb09afc4c2cac01acab5c3db79796e927ba37be40d69fb62a412639b6"
+  },
+  {
+   "name": "Iansui-OFL.txt",
+   "size": 4388,
+   "sha256": "ba756a625db54032da8e4c8e58a19519964b93fac04267ec15e14ee8c5cc82a5"
+  },
+  {
+   "name": "PIANO-LICENSE.txt",
+   "size": 1007,
+   "sha256": "a0c7cfdf8bff5d66e2aaa9d603abc747878ad3ab79011664186abf7f308c1da5"
+  },
+  {
+   "name": "使用說明.md",
+   "size": 66191,
+   "sha256": "9eea09f538792603a62c33ec66684caeb1029c6c1953f3afbebfd4e9431c9902"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+piano.bin — the sound of the keyboard keys
+
+Samples: Salamander Grand Piano V3 by Alexander Holm
+Source: https://archive.org/details/SalamanderGrandPianoV3
+Licence: Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+         https://creativecommons.org/licenses/by/3.0/
+
+Taken from the npm package @audio-samples/piano-velocity8@1.0.5 (Jan Forst,
+https://github.com/darosh/samples-piano), which repackages one velocity layer of
+Salamander Grand Piano V3 as OGG files. Only the audio is used, not the package's code.
+
+What was changed: of the notes C, D#, F# and A from C2 to C7 (21 samples), each was
+mixed to mono, resampled to 22 050 Hz, the silence before the attack removed
+(2 ms kept), cut to 1.2 s with a 0.25 s linear fade-out, peak-normalised to -3 dBFS
+and stored as 16-bit PCM in piano.bin by rust/app/tools/piano-samples.py. The app
+pitch-shifts the nearest sample by up to one semitone to play the other keys.
+
+The changed samples in piano.bin are shared under the same licence, CC BY 3.0.
